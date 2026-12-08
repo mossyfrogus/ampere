@@ -1,0 +1,28 @@
+# environment / runtime
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+ampere.log
+esper.log
+nohup.out
+
+# personal state (EQ profiles are per-device user data, not source)
+profiles/*.json
+
+# session debris
+debug/*.log
+
+# AI/session scratch — never publish (untracked today; this keeps it that way)
+test_final_qa.py
+test_qa_edge_cases.py
+STAGE_*.md
+STAGE_*.txt
+*.bak
+*.bak-*
+
+# private pre-publish working doc
+PUBLISHING.md

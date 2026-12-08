@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- L: "hologram" — the emanator projecting a music note as a scanlined
+       hologram. Your library, projected for you. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#110d1c"/>
+      <stop offset="1" stop-color="#08060e"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#f26df9" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#f26df9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- projection beam -->
+  <path d="M216 428 L 296 428 L 384 96 L 128 96 Z" fill="url(#beam)"/>
+  <!-- the hologram note, scanlined -->
+  <g stroke="#ffb8ff" stroke-width="16" stroke-linecap="round" fill="none">
+    <path d="M232 328 V 152 L 344 128 V 300"/>
+  </g>
+  <ellipse cx="204" cy="330" rx="34" ry="26" fill="#f26df9"/>
+  <ellipse cx="316" cy="302" rx="34" ry="26" fill="#f26df9"/>
+  <!-- scanline gaps cut across the hologram -->
+  <g stroke="#0c0812" stroke-width="7">
+    <line x1="150" y1="180" x2="380" y2="180"/>
+    <line x1="150" y1="232" x2="380" y2="232"/>
+    <line x1="150" y1="284" x2="380" y2="284"/>
+  </g>
+  <!-- the emanator: sleek dark bar with a hot emitter -->
+  <rect x="196" y="422" width="120" height="26" rx="13" fill="#1c1526" stroke="#3a2b4d" stroke-width="3"/>
+  <circle cx="256" cy="435" r="8" fill="#ffd0ff"/>
+</svg>

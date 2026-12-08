@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- K: "JOI neon" — the giant ad sign, reduced to a mark: JOI in warm
+       neon strokes on the night, halo glow, tiny rain-streak shimmer. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#120d1d"/>
+      <stop offset="1" stop-color="#08060e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- J -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M132 148 V 296 C 132 344, 76 344, 68 308"
+          stroke="#f26df9" stroke-opacity="0.16" stroke-width="58"/>
+    <path d="M132 148 V 296 C 132 344, 76 344, 68 308"
+          stroke="#f26df9" stroke-opacity="0.32" stroke-width="34"/>
+    <path d="M132 148 V 296 C 132 344, 76 344, 68 308"
+          stroke="#ffd0ff" stroke-width="14"/>
+  </g>
+  <!-- O -->
+  <g fill="none">
+    <circle cx="256" cy="252" r="86" stroke="#f26df9" stroke-opacity="0.16" stroke-width="58"/>
+    <circle cx="256" cy="252" r="86" stroke="#f26df9" stroke-opacity="0.32" stroke-width="34"/>
+    <circle cx="256" cy="252" r="86" stroke="#ffd0ff" stroke-width="14"/>
+  </g>
+  <!-- I -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="416" y1="148" x2="416" y2="356" stroke="#f26df9" stroke-opacity="0.16" stroke-width="58"/>
+    <line x1="416" y1="148" x2="416" y2="356" stroke="#f26df9" stroke-opacity="0.32" stroke-width="34"/>
+    <line x1="416" y1="148" x2="416" y2="356" stroke="#ffd0ff" stroke-width="14"/>
+  </g>
+  <!-- baseline underglow on the wet street -->
+  <ellipse cx="256" cy="420" rx="180" ry="14" fill="#f26df9" opacity="0.14"/>
+</svg>

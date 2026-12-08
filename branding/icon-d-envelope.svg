@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Round 2, D: "envelope" — the app's own waveform-seek silhouette:
+       dense bars with a massive sub swell. The icon IS the seek bar. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10161d"/>
+      <stop offset="1" stop-color="#080b0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <g fill="#1e3a44">
+    <rect x="56"  y="236" width="18" height="40"  rx="9"/>
+    <rect x="86"  y="226" width="18" height="60"  rx="9"/>
+    <rect x="116" y="210" width="18" height="92"  rx="9"/>
+    <rect x="146" y="188" width="18" height="136" rx="9"/>
+  </g>
+  <g fill="#5ee7f2">
+    <rect x="176" y="150" width="18" height="212" rx="9"/>
+    <rect x="206" y="108" width="18" height="296" rx="9"/>
+    <rect x="236" y="76"  width="18" height="360" rx="9"/>
+    <rect x="266" y="108" width="18" height="296" rx="9"/>
+    <rect x="296" y="150" width="18" height="212" rx="9"/>
+  </g>
+  <g fill="#1e3a44">
+    <rect x="326" y="188" width="18" height="136" rx="9"/>
+    <rect x="356" y="210" width="18" height="92"  rx="9"/>
+    <rect x="386" y="226" width="18" height="60"  rx="9"/>
+    <rect x="416" y="236" width="18" height="40"  rx="9"/>
+  </g>
+  <!-- amber playhead kissing the peak -->
+  <rect x="243" y="52" width="4" height="408" fill="#f0a832" opacity="0.85"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- BASS-LINE icon draft B: "woofer" — a sub cone mid-pulse, rings
+       radiating. Reads as speaker AND vinyl. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131a22"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </linearGradient>
+    <radialGradient id="dome" cx="0.4" cy="0.35" r="1">
+      <stop offset="0" stop-color="#8df2fa"/>
+      <stop offset="0.55" stop-color="#39b7c4"/>
+      <stop offset="1" stop-color="#10333c"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- radiating pressure rings, brighter near the cone -->
+  <circle cx="256" cy="256" r="204" fill="none" stroke="#5ee7f2" stroke-opacity="0.10" stroke-width="10"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#5ee7f2" stroke-opacity="0.22" stroke-width="12"/>
+  <circle cx="256" cy="256" r="132" fill="none" stroke="#5ee7f2" stroke-opacity="0.45" stroke-width="14"/>
+  <circle cx="256" cy="256" r="96"  fill="none" stroke="#5ee7f2" stroke-opacity="0.85" stroke-width="16"/>
+  <!-- cone dome -->
+  <circle cx="256" cy="256" r="58" fill="url(#dome)"/>
+  <!-- amber stylus glint on the outer ring -->
+  <circle cx="256" cy="52" r="14" fill="#f0a832"/>
+</svg>

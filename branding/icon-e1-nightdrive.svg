@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- E refined (v1): the wave stays fully ABOVE the horizon — one big bass
+       swell + a smaller harmonic — so the reflection below is a clean fading
+       mirror instead of a tangle. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1520"/>
+      <stop offset="0.60" stop-color="#0a0e15"/>
+      <stop offset="1" stop-color="#06080c"/>
+    </linearGradient>
+    <linearGradient id="refl" x1="0" y1="320" x2="0" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5ee7f2" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#5ee7f2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- horizon -->
+  <line x1="44" y1="312" x2="468" y2="312" stroke="#243342" stroke-width="3"/>
+  <!-- the wave: big bass swell, then its smaller harmonic -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M48 312 C 104 118, 200 118, 256 312 C 300 178, 396 178, 464 312"
+          stroke="#5ee7f2" stroke-opacity="0.10" stroke-width="48"/>
+    <path d="M48 312 C 104 118, 200 118, 256 312 C 300 178, 396 178, 464 312"
+          stroke="#5ee7f2" stroke-opacity="0.22" stroke-width="26"/>
+    <path d="M48 312 C 104 118, 200 118, 256 312 C 300 178, 396 178, 464 312"
+          stroke="#aef4fa" stroke-width="10"/>
+  </g>
+  <!-- clean mirrored reflection, fading with depth -->
+  <path d="M48 312 C 104 506, 200 506, 256 312 C 300 446, 396 446, 464 312"
+        fill="none" stroke="url(#refl)" stroke-width="10" stroke-linecap="round"/>
+  <!-- amber sun kissing the big crest -->
+  <circle cx="152" cy="166" r="13" fill="#f0a832"/>
+</svg>

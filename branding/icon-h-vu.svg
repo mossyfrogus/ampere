@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- H: "VU" — an analog meter with the needle buried in the red.
+       Bass as an instrument-panel reading. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10161d"/>
+      <stop offset="1" stop-color="#080b0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- scale arc: cyan run, amber overload zone -->
+  <path d="M96 356 A 176 176 0 0 1 342 196" fill="none"
+        stroke="#5ee7f2" stroke-width="22" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M362 210 A 176 176 0 0 1 416 356" fill="none"
+        stroke="#f0a832" stroke-width="22" stroke-linecap="round"/>
+  <!-- tick marks -->
+  <g stroke="#2a3846" stroke-width="6" stroke-linecap="round">
+    <line x1="128" y1="322" x2="150" y2="334"/>
+    <line x1="172" y1="264" x2="190" y2="282"/>
+    <line x1="238" y1="228" x2="248" y2="250"/>
+    <line x1="310" y1="228" x2="302" y2="250"/>
+    <line x1="376" y1="272" x2="360" y2="288"/>
+  </g>
+  <!-- needle slammed into the amber -->
+  <line x1="256" y1="380" x2="384" y2="252" stroke="#f0a832" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="256" cy="380" r="26" fill="#1a242e" stroke="#5ee7f2" stroke-width="6"/>
+</svg>

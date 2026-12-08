@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Round 2, E: "night drive" — thin neon bass wave over a horizon,
+       mirrored reflection fading below. Synthwave/2049 register. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1420"/>
+      <stop offset="0.62" stop-color="#0a0e15"/>
+      <stop offset="1" stop-color="#06080c"/>
+    </linearGradient>
+    <linearGradient id="refl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ee7f2" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5ee7f2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- horizon -->
+  <line x1="48" y1="312" x2="464" y2="312" stroke="#22303e" stroke-width="3"/>
+  <!-- neon wave: glow layers then hot core -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M48 312 C 120 120, 200 120, 256 240 S 400 400, 464 312"
+          stroke="#5ee7f2" stroke-opacity="0.10" stroke-width="46"/>
+    <path d="M48 312 C 120 120, 200 120, 256 240 S 400 400, 464 312"
+          stroke="#5ee7f2" stroke-opacity="0.22" stroke-width="24"/>
+    <path d="M48 312 C 120 120, 200 120, 256 240 S 400 400, 464 312"
+          stroke="#aef4fa" stroke-width="9"/>
+  </g>
+  <!-- reflection below the horizon -->
+  <path d="M48 312 C 120 504, 200 504, 256 384 S 400 224, 464 312"
+        fill="none" stroke="url(#refl)" stroke-width="9" stroke-linecap="round"
+        transform="translate(0, 0)" opacity="0.8"/>
+  <!-- amber sun-dot at the crest -->
+  <circle cx="163" cy="168" r="12" fill="#f0a832"/>
+</svg>

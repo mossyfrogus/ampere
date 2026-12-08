@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- BASS-LINE icon draft C: "bass shelf" — an EQ silhouette where the
+       low end towers; the literal bass-boost curve as a mark. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131a22"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8df2fa"/>
+      <stop offset="1" stop-color="#1d6a74"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- bars: bass towers, mids step down, treble flat -->
+  <g fill="url(#bar)">
+    <rect x="76"  y="104" width="56" height="304" rx="20"/>
+    <rect x="156" y="144" width="56" height="264" rx="20"/>
+    <rect x="236" y="232" width="56" height="176" rx="20"/>
+    <rect x="316" y="296" width="56" height="112" rx="20"/>
+    <rect x="396" y="328" width="56" height="80"  rx="20"/>
+  </g>
+  <!-- amber cap on the deepest bar -->
+  <rect x="76" y="104" width="56" height="26" rx="13" fill="#f0a832"/>
+  <!-- ground line -->
+  <line x1="64" y1="428" x2="456" y2="428" stroke="#2a3846" stroke-width="6" stroke-linecap="round"/>
+</svg>

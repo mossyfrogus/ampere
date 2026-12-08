@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- BASS-LINE icon draft A: "sub-wave" — one deep bass cycle owns the tile;
+       the treble ripple is an afterthought. Glow faked with layered strokes
+       (QtSvg has no blur filters). -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131a22"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- baseline hairline -->
+  <line x1="64" y1="256" x2="448" y2="256" stroke="#2a3846" stroke-width="4"/>
+  <!-- the bass cycle: glow layers then core -->
+  <path d="M64 256 C 128 96, 192 96, 256 256 S 384 416, 448 256"
+        fill="none" stroke="#5ee7f2" stroke-opacity="0.12" stroke-width="64" stroke-linecap="round"/>
+  <path d="M64 256 C 128 96, 192 96, 256 256 S 384 416, 448 256"
+        fill="none" stroke="#5ee7f2" stroke-opacity="0.25" stroke-width="40" stroke-linecap="round"/>
+  <path d="M64 256 C 128 96, 192 96, 256 256 S 384 416, 448 256"
+        fill="none" stroke="#5ee7f2" stroke-width="20" stroke-linecap="round"/>
+  <!-- faint treble ripple riding the tail -->
+  <path d="M336 256 q 14 -34 28 0 q 14 34 28 0 q 14 -34 28 0"
+        fill="none" stroke="#f0a832" stroke-opacity="0.75" stroke-width="7" stroke-linecap="round"/>
+</svg>

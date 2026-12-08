@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Round 2, F: "the drop" — a signal running flat until it plunges into
+       one deep sub cycle. The bass drop as a mark. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10161d"/>
+      <stop offset="1" stop-color="#080b0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M56 176 H 232 C 288 176, 268 428, 336 428 C 396 428, 380 256, 456 240"
+          stroke="#5ee7f2" stroke-opacity="0.10" stroke-width="56"/>
+    <path d="M56 176 H 232 C 288 176, 268 428, 336 428 C 396 428, 380 256, 456 240"
+          stroke="#5ee7f2" stroke-opacity="0.22" stroke-width="32"/>
+    <path d="M56 176 H 232 C 288 176, 268 428, 336 428 C 396 428, 380 256, 456 240"
+          stroke="#5ee7f2" stroke-width="14"/>
+  </g>
+  <!-- amber spark where it lets go -->
+  <circle cx="232" cy="176" r="13" fill="#f0a832"/>
+</svg>

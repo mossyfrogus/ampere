@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- I: "monolith" — a dark brutalist slab with a glowing waveform seam
+       cut straight through it. Wallace-building energy. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d131b"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <linearGradient id="slab" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1b2530"/>
+      <stop offset="0.5" stop-color="#141c25"/>
+      <stop offset="1" stop-color="#0e141b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- the slab -->
+  <rect x="128" y="72" width="256" height="368" rx="14" fill="url(#slab)"/>
+  <rect x="128" y="72" width="256" height="368" rx="14" fill="none" stroke="#26333f" stroke-width="3"/>
+  <!-- the glowing seam: a bass wave cut through the stone -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M128 300 C 176 180, 224 180, 256 300 S 336 420, 384 300"
+          stroke="#5ee7f2" stroke-opacity="0.14" stroke-width="44"/>
+    <path d="M128 300 C 176 180, 224 180, 256 300 S 336 420, 384 300"
+          stroke="#5ee7f2" stroke-opacity="0.30" stroke-width="22"/>
+    <path d="M128 300 C 176 180, 224 180, 256 300 S 336 420, 384 300"
+          stroke="#c9f7fb" stroke-width="8"/>
+  </g>
+  <!-- amber service light at the slab's crown -->
+  <circle cx="256" cy="102" r="9" fill="#f0a832"/>
+</svg>
